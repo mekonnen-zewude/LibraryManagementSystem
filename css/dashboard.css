@@ -140,10 +140,15 @@
 /* ---------- Stat cards ---------- */
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  /* 6 cards → 3 per row on wide screens; auto-fill with equal columns */
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
   margin-bottom: 24px;
 }
+/* On narrower viewports, collapse gracefully */
+@media (max-width: 1100px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px)  { .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+@media (max-width: 420px)  { .stats-grid { grid-template-columns: 1fr; } }
 .stat-card {
   background: var(--white);
   border-radius: var(--radius);

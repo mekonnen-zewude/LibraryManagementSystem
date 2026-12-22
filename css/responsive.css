@@ -16,7 +16,6 @@
   .menu-toggle { display: inline-flex; }
   .topbar { padding: 0 16px; }
   .user-meta { display: none; }
-  .stats-grid { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
   .topbar-logo { height: 36px; }
 }
 
@@ -30,7 +29,6 @@
   .avatar { width: 34px; height: 34px; font-size: 12px; }
   .topbar-logo { height: 30px; }
 
-  .stats-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .stat-card { padding: 14px; gap: 12px; }
   .stat-icon { width: 42px; height: 42px; border-radius: 10px; }
   .stat-icon svg { width: 19px; height: 19px; }
